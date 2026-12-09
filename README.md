@@ -68,3 +68,7 @@ Computer Science Student at UMBC
 ## Project Status
 
 Completed personal project.
+
+## Application Screenshot
+
+![Flight Price Tracker](screenshot.png)
